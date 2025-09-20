@@ -9,7 +9,7 @@ It provides both an interactive notebook for quick experimentation and standalon
 - **Workshop Paper Collection** – Crawls and stores workshop paper information.
 
 ## Execute the remaining notebook cells to start crawling.
-~bash```
+```bash
 git clone https://github.com/D-Luo-YX/VLDB_WebCrawlers.git
 cd VLDB_WebCrawlers
 pip install -r requirements.txt
